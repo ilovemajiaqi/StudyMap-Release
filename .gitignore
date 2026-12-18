@@ -1,0 +1,4 @@
+# Release binaries are uploaded to GitHub Releases, not committed (100 MB file limit).
+/release-assets/
+.DS_Store
+Thumbs.db

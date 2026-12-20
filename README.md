@@ -20,14 +20,14 @@
 
 ## 在线演示
 
-> 演示环境由作者提供，**服务器地址不公开**；如需在线体验，请通过作品集联系作者获取访问地址。
+**在线体验地址：<https://1.92.90.5:18443>**（浏览器直接打开即可；Windows 推荐下载下方的「演示服务器版」安装包，安装后点开始菜单「StudyMap 演示服务器」直达）
 
 - 演示账号：`xulaoliu`
 - 演示密码：`studymap2026`
 - 演示账号已配置 **Ollama Cloud** 文本模型：默认 `deepseek-v4.1-flash:1214`（支持 thinking / tools / vision，可切换其它 29 个云端模型）。
 - 全双工语音导师：实时识别使用通义千问 `qwen3-asr-flash-realtime`，TTS 使用浏览器本地朗读。
 - 演示账号为公共体验账号，**请勿上传隐私或重要文件**，数据可能被重置；如需保留自己的数据，可在登录页注册独立账号（个人工作区与演示账号隔离）。
-- 如需自行本地部署，Windows 安装包中的 `studymap.exe` 不带参数运行即为本地单机模式。
+- 只想自己单机使用：下载 Windows「本地版」安装包，不需要服务器和 Docker，数据保存在 `%LOCALAPPDATA%\StudyMapDesktop`。如需连接自托管服务器，运行 `studymap.exe --remote <服务器地址>`；服务器端不在本发行仓库内，需从源码自行构建。
 
 ### 宣传片
 
@@ -46,28 +46,33 @@
 
 ---
 
-## 下载（v1.0.0 · 两个版本）
+## 下载（v1.0.0 · Windows 两个安装包 + Android 客户端）
 
 | 版本 | 文件 | 说明 |
 | --- | --- | --- |
-| **Windows** | [StudyMap-Setup-v1.0.0-x64.exe](../../releases/download/v1.0.0/StudyMap-Setup-v1.0.0-x64.exe) | 完整双模式安装包（约 178 MB）：开始菜单 `StudyMap` 快捷方式直接连接演示服务器；同一 `studymap.exe` 不带参数运行即为本地单机模式。 |
-| **Android** | [StudyMap-Android-v1.0.0-universal.apk](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-universal.apk) | 通用 APK（约 23 MB，含 arm64-v8a / armeabi-v7a / x86 / x86_64）。连接页输入作者提供的演示服务器地址，或扫描 Windows 登录页二维码即可登录演示账号。 |
+| **Windows 本地版** | [StudyMap-Setup-v1.0.0-x64.exe](../../releases/download/v1.0.0/StudyMap-Setup-v1.0.0-x64.exe) | 自己用（约 178 MB）：开始菜单只有「StudyMap」，双击即启动本地单机模式，内置后端与数据全部在本机，不需要服务器和 Docker。 |
+| **Windows 演示服务器版** | [StudyMap-Demo-Setup-v1.0.0-x64.exe](../../releases/download/v1.0.0/StudyMap-Demo-Setup-v1.0.0-x64.exe) | 看在线演示（约 178 MB）：开始菜单「StudyMap 演示服务器」带 `--remote https://1.92.90.5:18443`，双击直达演示服务器；与本地版独立安装、可同时存在。 |
+| **Android** | [StudyMap-Android-v1.0.0-universal.apk](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-universal.apk) | 通用 APK（约 23 MB，含 arm64-v8a / armeabi-v7a / x86 / x86_64）：纯客户端，连接页填 `https://1.92.90.5:18443` 或扫码连接，可登录演示账号或注册个人账号。 |
 
 > 备用 Android 包：[arm64-v8a 精简版](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-arm64-v8a.apk) · [全部发行文件](../../releases/latest)
 
 ### 首次使用
 
-**Windows**
+**Windows 本地版（自己用）**
 
 1. 运行 `StudyMap-Setup-v1.0.0-x64.exe` 完成安装（当前用户目录，无需管理员权限）。
-2. 开始菜单打开 **StudyMap**，已配置连接作者的演示服务器，用 `xulaoliu / studymap2026` 登录；在开始菜单右键图标可固定到「开始」屏幕。
-3. 退出账号后可在侧边栏切换账号或注册自己的账号。
-4. 想用本地单机模式：直接运行程序目录下的 `studymap.exe`（不带参数），数据保存在 `%LOCALAPPDATA%\StudyMapDesktop`，不需要服务器和 Docker。
+2. 开始菜单打开 **StudyMap** → 本地单机模式：数据保存在 `%LOCALAPPDATA%\StudyMapDesktop`，不需要服务器和 Docker；在「模型连接」里配置自己的 API Key 即可使用。右键图标可固定到「开始」屏幕。
+3. 如需连接自己的服务器：运行 `studymap.exe --remote https://你的服务器地址`（自托管服务器需自行从源码构建，本仓库不包含服务器端）。
+
+**Windows 演示服务器版（看演示）**
+
+1. 运行 `StudyMap-Demo-Setup-v1.0.0-x64.exe` 完成安装（与本地版目录独立，可同时安装）。
+2. 开始菜单打开 **StudyMap 演示服务器** → 自动连接 `https://1.92.90.5:18443`，用 `xulaoliu / studymap2026` 登录。
 
 **Android**
 
-1. 安装 APK，打开后连接页填写作者提供的演示服务器地址（或扫描 Windows 登录页二维码）。
-2. 登录演示账号 / 个人账号。语音需允许麦克风权限。
+1. 安装 APK，打开后在连接页填写 `https://1.92.90.5:18443`（或扫描服务端登录页二维码）。
+2. 登录演示账号 `xulaoliu / studymap2026` 或注册个人账号。语音需允许麦克风权限。
 
 ---
 
@@ -83,7 +88,7 @@
 - **全双工语音导师**：实时语音对话、打断、朗读；桌面 WebView2 与 Android 原生壳均可使用。
 - **记忆与反思**：学习过程沉淀为可管理的记忆与阶段反思，反哺下一轮规划。
 - **Agent 工作区**：受控 Docker 沙箱内的代码执行、文件读写、文档转换、浏览器任务、Skill 脚本与隔离 stdio MCP。
-- **桌面 / 远程双模式**：Windows 安装包默认支持连接自托管服务器（`--remote`），不带参数即为本地单机；Android 作为原生客户端连接同一服务器，双端同一账号数据互通。
+- **桌面 / 远程双模式**：Windows 安装包默认即本地单机（不带参数运行）；需要连接自托管服务器时使用 `--remote <url>`。Android 作为原生客户端连接同一服务器，双端同一账号数据互通。
 - **模型可插拔**：演示与个人账号均已接入 Ollama Cloud（默认 `deepseek-v4.1-flash:1214`）；支持 OpenAI 兼容接口、通义千问等模型服务。
 
 ### 技术架构

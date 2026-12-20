@@ -26,7 +26,7 @@
 - 演示密码：`studymap2026`
 - 演示账号已配置 **Ollama Cloud** 文本模型：默认 `deepseek-v4.1-flash:1214`（支持 thinking / tools / vision，可切换其它 29 个云端模型）。
 - 全双工语音导师：实时识别使用通义千问 `qwen3-asr-flash-realtime`，TTS 使用浏览器本地朗读。
-- 演示账号为公共体验账号，**请勿上传隐私或重要文件**，数据可能被重置；如需保留自己的数据，可在登录页注册独立账号（个人工作区与演示账号隔离）。
+- 演示账号为公共体验账号，**请勿上传隐私或重要文件**，数据可能被重置；演示服务器已关闭公开注册，只保留演示账号与作者个人账号。
 - 只想自己单机使用：下载 Windows「本地版」安装包，不需要服务器和 Docker，数据保存在 `%LOCALAPPDATA%\StudyMapDesktop`。如需连接自托管服务器，运行 `studymap.exe --remote <服务器地址>`；服务器端不在本发行仓库内，需从源码自行构建。
 
 ### 宣传片
@@ -52,7 +52,7 @@
 | --- | --- | --- |
 | **Windows 本地版** | [StudyMap-Setup-v1.0.0-x64.exe](../../releases/download/v1.0.0/StudyMap-Setup-v1.0.0-x64.exe) | 自己用（约 178 MB）：开始菜单只有「StudyMap」，双击即启动本地单机模式，内置后端与数据全部在本机，不需要服务器和 Docker。 |
 | **Windows 演示服务器版** | [StudyMap-Demo-Setup-v1.0.0-x64.exe](../../releases/download/v1.0.0/StudyMap-Demo-Setup-v1.0.0-x64.exe) | 看在线演示（约 178 MB）：开始菜单「StudyMap 演示服务器」带 `--remote https://1.92.90.5:18443`，双击直达演示服务器；与本地版独立安装、可同时存在。 |
-| **Android** | [StudyMap-Android-v1.0.0-universal.apk](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-universal.apk) | 通用 APK（约 23 MB，含 arm64-v8a / armeabi-v7a / x86 / x86_64）：纯客户端，连接页填 `https://1.92.90.5:18443` 或扫码连接，可登录演示账号或注册个人账号。 |
+| **Android** | [StudyMap-Android-v1.0.0-universal.apk](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-universal.apk) | 通用 APK（约 23 MB，含 arm64-v8a / armeabi-v7a / x86 / x86_64）：纯客户端，连接页填 `https://1.92.90.5:18443` 或扫码连接，登录演示账号体验。 |
 
 > 备用 Android 包：[arm64-v8a 精简版](../../releases/download/v1.0.0/StudyMap-Android-v1.0.0-arm64-v8a.apk) · [全部发行文件](../../releases/latest)
 
@@ -72,7 +72,7 @@
 **Android**
 
 1. 安装 APK，打开后在连接页填写 `https://1.92.90.5:18443`（或扫描服务端登录页二维码）。
-2. 登录演示账号 `xulaoliu / studymap2026` 或注册个人账号。语音需允许麦克风权限。
+2. 登录演示账号 `xulaoliu / studymap2026`。语音需允许麦克风权限。
 
 ---
 

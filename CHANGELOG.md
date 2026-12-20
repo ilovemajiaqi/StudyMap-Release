@@ -28,3 +28,6 @@
 
 - 语音 WSS 首次连接超时：预装 NLTK `punkt_tab` 分词数据并配置 `NLTK_DATA`，避免 Pipecat 语音管线预热时联网下载阻塞。
 - 远程桌面壳 WebView2 启动检测脚本不再限定 `127.0.0.1`，远程 origin 可正常完成启动握手。
+- 演示服务器关闭公开注册（`STUDYMAP_ENABLE_REGISTRATION=false` + nginx 拦截 `/api/v1/auth/register`），登录页不再显示「创建新账号」，只保留演示账号与作者个人账号。
+- 演示会话补齐消息版本记录并预生成推荐问题，修复每个对话弹出「问题提示生成失败」的问题；Ollama 手动定价补充缓存输入单价，避免未知金额触发预算拦截。
+- 演示会话快照指向 Ollama Cloud，服务商降级提示显示服务商名称而非内部 ID。
